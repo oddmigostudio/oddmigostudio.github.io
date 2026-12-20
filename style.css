@@ -1,0 +1,15 @@
+:root{--ink:#1b1430;--gold:#ffd27a;--paper:#fffaf2}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.6 system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper)}
+header{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;background:var(--ink)}
+.brand{font-weight:800;font-size:1.3rem;color:var(--gold);text-decoration:none}.brand span{color:#fff;font-weight:400}
+nav{display:flex;flex-wrap:wrap;gap:1rem}nav a{color:#fff}nav a[aria-current]{color:var(--gold);font-weight:700}
+main,footer{max-width:44rem;margin:0 auto;padding:1.5rem 1.25rem}
+h1{line-height:1.2;font-size:clamp(1.6rem,6vw,2.4rem)}h2{font-size:1.2rem;margin-top:2rem}
+.lead{font-size:1.15rem}
+img{display:block;margin:1.5rem auto;max-width:100%;height:auto;border-radius:1rem}
+.cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.cards section{background:#fff;border:2px solid var(--ink);border-radius:1rem;padding:0 1rem}
+code{overflow-wrap:anywhere}a{color:#4a2fb0}
+footer{border-top:1px solid #d8d0c0;font-size:.9rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:.5rem;top:.5rem;background:#fff;padding:.5rem;z-index:1}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | ODDMIGO Studio</title>
+<meta name="description" content="How the ODDMIGO Studio publishing tool accesses, stores and uses YouTube and Google account data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">ODDMIGO <span>Studio</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<main id="main">
+
+<h1>Privacy Policy</h1>
+<p>Effective date: 20 December 2026.</p>
+<p>This policy covers the ODDMIGO Studio website and the private ODDMIGO Studio publishing tool (the "Tool"). The Tool is operated and used only by the owner of ODDMIGO Studio, with the owner's own accounts.</p>
+<h2>YouTube API Services</h2>
+<p>The Tool uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of information is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+<h2>Permission requested and why</h2>
+<p>The Tool requests one Google OAuth scope, <code>https://www.googleapis.com/auth/youtube</code> (manage your YouTube account). It is used to:</p>
+<ul>
+<li>read the channel name, to confirm that uploads go to the right channel;</li>
+<li>upload approved episodes as public videos, with title, description, tags and an altered or synthetic content disclosure;</li>
+<li>set the video thumbnail;</li>
+<li>list and create playlists, and add the uploaded video to one;</li>
+<li>check the processing and privacy status of uploaded videos;</li>
+<li>read view, like and comment counts of uploaded videos about 24 and 72 hours after publication.</li>
+</ul>
+<p>The permission is broader than these actions. The Tool does not use it to edit or delete other videos, and does not read comments, subscriber lists or watch history.</p>
+<h2>What is stored, and where</h2>
+<ul>
+<li>The OAuth client ID, client secret and refresh token: in a configuration file on the owner's computer and on a private server run by the owner, where it is readable by the administrator and the Tool's service account. Short-lived access tokens are requested when needed and are not saved by the Tool.</li>
+<li>The channel name, video IDs, video addresses, upload status and error messages: in a database on that server, and in backups of it.</li>
+<li>View, like and comment counts: sent as a message to the owner's private Telegram chat.</li>
+</ul>
+<p>Requests to Google are sent over HTTPS. While the authorization stays valid, these items are kept until the owner asks for deletion.</p>
+<h2>Sharing</h2>
+<p>Google account data is not sold and is not used for advertising. It is shared only as needed to run the Tool: with Google and YouTube, with the server hosting provider that stores it, and with Telegram, which carries the owner's status messages and statistics.</p>
+<p>The Tool also publishes the owner's episodes to TikTok and Instagram (through Buffer) and to Facebook. Those services receive the episode and its caption, not Google account data.</p>
+<p>The Tool's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Revoking access and deleting data</h2>
+<p>Access can be revoked at any time at <a href="https://security.google.com/settings/security/permissions">Google security settings</a>.</p>
+<p>When Google no longer accepts the authorization, the Tool stops using YouTube and notifies the owner. If it is not reconnected, after six days the Tool deletes the channel name, video IDs and video addresses from its database and empties the credential file on the server. Server database backups are removed automatically after seven days.</p>
+<p>The owner can also delete at once, with a private command that revokes the token at Google and performs the same deletion. The copy of the credential file on the owner's computer and messages already in the owner's Telegram chat are removed by the owner by hand, within the same period. Videos on the channel are not affected. To ask a question about deletion, write to the address below.</p>
+<h2>This website</h2>
+<p>These pages set no cookies and load no analytics, advertising or third-party scripts. The company that hosts them may keep ordinary server logs, such as visitor IP addresses.</p>
+<h2>Changes and contact</h2>
+<p>Changes are published on this page with a new effective date. Questions or complaints about privacy: <a href="mailto:oddmigostudio@gmail.com">oddmigostudio@gmail.com</a>.</p>
+</main>
+<footer><p>ODDMIGO Studio. Contact: <a href="mailto:oddmigostudio@gmail.com">oddmigostudio@gmail.com</a></p><p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p></footer>
+</body>
+</html>
